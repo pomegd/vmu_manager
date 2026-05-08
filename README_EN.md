@@ -51,7 +51,16 @@ Turning on Real Mode changes how the icon appears on the Dreamcast menu screen:
 
 ### Others
 - Copy & paste and drag & drop to move data between VMUs
+- Create EXTRA.BG
+- Create Jet Set Radio / Jet Grind Radio custom graffiti
 - Detailed metadata view, Hex view
+- Image preview for various formats
+  - ICONDATA.VMS
+  - EXTRA.BG
+  - Pictures saved by DreamPassport / DreamKey
+  - Jet Set Radio / Jet Grind Radio custom graffiti
+  - Photos taken with D2's camera mode
+
 
 ## Usage
 
@@ -95,10 +104,7 @@ Missing keys fall back to Japanese (ja) automatically.
 May or may not be implemented, depending on mood.
 
 - Plugin support for per-game structure display
-- Data generator for importing images into Jet Set Radio
-- Viewing and extracting DreamEye photo data
 - Save editor functionality
-- Support for replacing the EXTRA.BG image
 
 ## Acknowledgements
 This tool builds on prior research and technical documentation from the following people and projects:

@@ -50,7 +50,17 @@ Real Mode をONにすることで、Dreamcast のメニュー画面の見た目�
 
 ### その他
 - コピー&ペーストや D&D で他の VMU へのデータコピー
+- EXTRA.BGの作成
+- Jet Set Radio/Jet Grind Radioのカスタムグラフィティの作成
 - 詳細メタ情報、Hex ビュー
+- 各種画像のプレビュー機能
+  - ICONDATA.VMS
+  - EXTRA.BG
+  - DreamPassport、DreamKeyで保存した画像
+  - DreamEyeで撮影・保存した画像
+  - Jet Set Radio/Jet Grind Radioのカスタムグラフィティ
+  - D2のカメラモードで撮影した写真
+
 
 ## 使い方
 
@@ -94,10 +104,7 @@ Real Mode をONにすることで、Dreamcast のメニュー画面の見た目�
 気が向いたら対応するかもしれません。
 
 - ゲームごとの構造体を表示するプラグイン対応
-- Jet Set Radioの画像インポート用データジェネレーター
-- DreamEyeの写真データ表示、抽出
 - セーブエディタ機能
-- EXTRA.BGの画像差し替え対応
 
 ## 謝辞
 本ツールの開発にあたり、以下の方々の先行研究・技術資料を参考にさせていただきました。
